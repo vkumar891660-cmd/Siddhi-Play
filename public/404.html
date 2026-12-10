@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Siddhi Play</title>
+    <script>
+      (function () {
+        var path = window.location.pathname;
+        var parts = path.split('/').filter(Boolean);
+        var isGithubIo = /\.github\.io$/i.test(window.location.hostname);
+        var target = isGithubIo && parts.length > 0 ? '/' + parts[0] + '/' : '/';
+        if (path !== target && !sessionStorage.getItem('siddhi_404_redirected')) {
+          sessionStorage.setItem('siddhi_404_redirected', '1');
+          window.location.replace(target);
+        }
+      })();
+    </script>
+  </head>
+  <body style="background:#050A18;color:#F8FAFC;font-family:system-ui,sans-serif;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;padding:24px;text-align:center;">
+    <div>
+      <h1 style="font-size:20px;margin-bottom:8px;">Siddhi Play</h1>
+      <p style="font-size:14px;opacity:0.8;margin-bottom:16px;">Redirecting to music player...</p>
+      <a href="./" style="color:#38BDF8;text-decoration:underline;font-size:14px;">Open Siddhi Play</a>
+    </div>
+  </body>
+</html>

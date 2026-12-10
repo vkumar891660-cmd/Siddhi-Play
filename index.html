@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Siddhi Play — Feel The Music</title>
+    <meta
+      name="description"
+      content="Feel The Music — Premium 3D Glassmorphism Offline & Online Music Player with Local Import, Custom Thumbnails, Equalizer, and Playlists."
+    />
+    <meta property="og:title" content="Siddhi Play — Feel The Music" />
+    <meta
+      property="og:description"
+      content="Premium 3D Glassmorphism Offline & Online Music Player with Local Import, Custom Thumbnails, Equalizer, and Playlists."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#060B1A" />
+    <script>
+      if (
+        /\.github\.io$/i.test(window.location.hostname) &&
+        /^\/[^/.]+$/.test(window.location.pathname)
+      ) {
+        window.location.replace(
+          window.location.pathname + '/' + window.location.search + window.location.hash
+        );
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#F4F7FC] dark:bg-[#050A18] text-slate-900 dark:text-slate-100 antialiased selection:bg-blue-500/30">
+    <div id="root">
+      <div
+        id="siddhi-boot-fallback"
+        style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center;font-family:system-ui,-apple-system,sans-serif;background:#050A18;color:#F8FAFC;"
+      >
+        <div style="max-width:360px;">
+          <div style="font-size:20px;font-weight:700;margin-bottom:8px;">Siddhi Play</div>
+          <div id="siddhi-boot-msg" style="font-size:13px;color:#94A3B8;line-height:1.5;">
+            Loading music player...
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      window.setTimeout(function () {
+        if (!window.__SIDDHI_MOUNTED__) {
+          var el = document.getElementById('siddhi-boot-msg');
+          if (el) {
+            el.innerHTML =
+              'App scripts could not load from this URL.<br><br>If you published on GitHub Pages, open repository <strong>Settings &rarr; Pages &rarr; Source</strong> and select <strong>GitHub Actions</strong>, then re-run the deploy workflow.';
+          }
+        }
+      }, 3500);
+    </script>
+  </body>
+</html>

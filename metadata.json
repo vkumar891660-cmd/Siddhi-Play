@@ -1,0 +1,6 @@
+{
+  "name": "Siddhi Play",
+  "description": "Feel The Music — Premium 3D Glassmorphism Offline & Online Music Player with Local Import, Custom Thumbnails, Equalizer, and Playlists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
